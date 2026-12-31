@@ -28,9 +28,10 @@ that one folder of shell scripts — because mostly it just reads text and judge
 
 ## Quick start
 
-Requires **Node.js 20+**. Nothing else. Grab the folder (clone it or download a ZIP), then:
+Requires **Node.js 20+**. Nothing else.
 
 ```bash
+git clone https://github.com/scream6969/vibecheck.git
 cd vibecheck
 node bin/vibecheck.js .
 npm test          # 63 tests, no install step needed
@@ -81,7 +82,7 @@ This is `vibecheck .` run on this very repository (colors not included):
 
   BREAKDOWN
   Documentation  ████████████████████████ 100 15%
-    README.md (253 lines) · MIT license · comments 3.7%
+    README.md (254 lines) · MIT license · comments 3.7%
   Tests          ████████████████████████ 100 20%
     7 test files · 1,183 test lines · 0.67 test:code ratio
   Restraint      ██████████████████████░░  92 25%
@@ -92,7 +93,7 @@ This is `vibecheck .` run on this very repository (colors not included):
     8 commits · last today · 0% night-owl · 0% lazy messages
 
   THE RECEIPTS
-  Size     24 files · 3,400 lines · 2,936 code
+  Size     24 files · 3,401 lines · 2,936 code
   Stack    JavaScript 100%
   Biggest  src/signals.js (574 lines)
   Tests    7 files · 1,183 lines · 0.67 test:code ratio
