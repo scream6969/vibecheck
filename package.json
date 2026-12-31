@@ -1,0 +1,32 @@
+{
+  "name": "vibecheck-cli",
+  "version": "1.0.0",
+  "description": "Your codebase has a vibe. This tells you what it is. A zero-dependency CLI that scores any project's vibes.",
+  "type": "module",
+  "bin": {
+    "vibecheck": "bin/vibecheck.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/vibecheck.js",
+    "test": "node --test",
+    "check": "node bin/vibecheck.js ."
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "vibe",
+    "vibe-coding",
+    "cli",
+    "code-quality",
+    "fun",
+    "zero-dependencies"
+  ],
+  "license": "MIT"
+}
